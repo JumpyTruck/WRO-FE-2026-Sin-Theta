@@ -117,7 +117,6 @@ Holds our custom PCB. Main rectangle seats the PCB, second smaller one houses th
     <td align="center">
       <strong>Second Story — Installed</strong><br>
       <img width="700" alt="SecondPlate" src="https://github.com/user-attachments/assets/0d1a5ada-f303-48a8-8647-91e77423706c" />
-
     </td>
   </tr>
 </table>
@@ -244,7 +243,7 @@ Sits atop the stand and holds the camera. Standalone piece so angle adjusts with
   <tr>
     <td align="center">
       <strong>Full Rear Axle Assembly — Installed</strong><br>
-      <img width="3995" height="3008" alt="Rear Axle Assembly" src="https://github.com/user-attachments/assets/f3cafbf5-ff0d-4a64-867b-973f18959075" />
+      <img width="800" alt="Rear Axle Assembly" src="https://github.com/user-attachments/assets/f3cafbf5-ff0d-4a64-867b-973f18959075" />
     </td>
   </tr>
 </table>
